@@ -1,0 +1,98 @@
+.navbar-brand{
+    font-size: 40px;
+    margin: 10px 50px;
+    font-weight: bold;
+    color:rgba(0, 0, 255, 0.752)!important;
+}
+.nav-item{
+    margin-right: 30px;
+    font-size: 17px;
+}
+.navbar-nav .nav-link:hover {
+  color: blue !important;
+}
+.search-btn {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.search-icon {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+.search-input {
+  padding: 8px 40px 8px 10px;
+  font-size: 15px;
+}
+.search-wrapper {
+  position: relative;
+  max-width: 220px;
+  width: 100%;
+}
+button:hover {
+  background-color: transparent;
+}
+.navbar {
+  padding: 10px 20px;
+  background-color: rgba(0, 0, 0, 0.845) !important;
+}
+
+.navbar-nav {
+  gap: 15px;
+}
+
+button.btn-danger:hover {
+  background-color: #c82333;
+}
+
+.navbar-nav .nav-link {
+  color: white !important;
+}
+
+.profile-popup {
+  position: absolute;
+  top: 80px;
+  right: 20px;
+  background-color: white;
+  color: #000;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  z-index: 100;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  width: 250px;
+}
+
+.modal-body input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+img.profile-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.offcanvas-body input {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.offcanvas img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+

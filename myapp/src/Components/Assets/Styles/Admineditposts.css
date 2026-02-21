@@ -1,0 +1,28 @@
+.admin-edit-container {
+  max-width: 600px;
+  margin: auto;
+  padding: 1rem;
+}
+
+.admin-edit-form label {
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.admin-edit-form input,
+.admin-edit-form textarea {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.admin-btn.save {
+  background-color: #4CAF50;
+  color: white;
+  margin-right: 0.5rem;
+}
+
+.admin-btn.cancel {
+  background-color: #f44336;
+  color: white;
+}

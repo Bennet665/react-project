@@ -1,0 +1,83 @@
+.edit-post-form {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.edit-post-form h2 {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #333;
+}
+
+.edit-post-form input,
+.edit-post-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.edit-post-form textarea {
+  resize: vertical;
+}
+
+.edit-post-form input:focus,
+.edit-post-form textarea:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+}
+
+.edit-post-form button {
+  padding: 10px 20px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.edit-post-form button:first-of-type {
+  background-color: #007bff;
+  color: white;
+}
+
+.edit-post-form button:first-of-type:hover {
+  background-color: #0056b3;
+}
+
+.edit-post-form .cancel-btn {
+  background-color: #6c757d;
+  color: white;
+}
+
+.edit-post-form .cancel-btn:hover {
+  background-color: #5a6268;
+}
+
+.edit-post-form .error {
+  color: #d93025;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+@media (max-width: 480px) {
+  .edit-post-form {
+    padding: 20px;
+    margin: 20px;
+  }
+
+  .edit-post-form button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}

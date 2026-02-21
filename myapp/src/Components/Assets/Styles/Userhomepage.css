@@ -1,0 +1,98 @@
+.home-page {
+  max-width: calc(100vw - 20px); 
+  margin: 5px;
+  min-height: calc(100vh - 20px);
+
+  padding: 100px 20px;
+  background-color: #f8f9fa;
+  background-image: url('../Images/backgroundimage1.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  box-sizing: border-box;
+}
+
+
+
+
+* {
+  box-sizing: border-box;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+
+
+.home-page::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 0;
+}
+
+.home-page > * {
+  position: relative;
+  z-index: 1;
+}
+
+.home-page h1 {
+  font-size: 2.5rem;
+  color: #ffffff;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+  animation: fadeInDown 1s ease-in-out;
+  margin-bottom: 20px;
+}
+
+@media (min-width: 768px) {
+  .home-page h1 {
+    font-size: 3.5rem;
+  }
+}
+
+.home-page .text-primary {
+  color: #00bfff;
+  font-style: italic;
+}
+
+.home-page p {
+  font-size: 1.3rem;
+  color: #ffffff !important;
+  max-width: 700px;
+  margin: 0 auto 30px auto;
+  line-height: 1.6;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+  animation: fadeInUp 1.2s ease-in-out;
+}
+
+.home-page button {
+  padding: 10px 20px;
+  font-size: 1.1rem;
+  border-radius: 6px;
+  background-color: #007bff;
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.home-page button:hover {
+  background-color: #0056b3;
+}
+
+
+
+
+

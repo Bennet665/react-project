@@ -1,0 +1,212 @@
+/* .useraddposts-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.useraddposts-container h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 24px;
+}
+
+.useraddposts-form input,
+.useraddposts-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border 0.3s ease;
+}
+
+.useraddposts-form input:focus,
+.useraddposts-form textarea:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.useraddposts-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.useraddposts-form button:hover {
+  background-color: #0056b3;
+}
+ */
+/* ================================ */
+/* USER ADD POSTS FORM DESIGN */
+/* ================================ */
+
+.useraddposts-container {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 30px;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #ffffff, #f3f6ff);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.useraddposts-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1f2937;
+  font-size: 24px;
+}
+
+.useraddposts-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.useraddposts-form input,
+.useraddposts-form textarea {
+  padding: 13px 14px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 15px;
+  background: #f9fafb;
+  transition: all 0.3s ease;
+}
+
+.useraddposts-form input:focus,
+.useraddposts-form textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.useraddposts-form textarea {
+  resize: none;
+}
+
+/* Submit Button */
+
+.useraddposts-form button {
+  padding: 13px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.useraddposts-form button:hover {
+  background: linear-gradient(135deg, #1d4ed8, #1e40af);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(37, 99, 235, 0.3);
+}
+
+.useraddposts-form button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+/* ================================ */
+/* TOASTIFY CUSTOM DESIGN */
+/* ================================ */
+
+.Toastify__toast-container {
+  top: 70px !important;
+  right: 20px !important;
+  z-index: 9999;
+}
+
+.Toastify__toast {
+  border-radius: 14px !important;
+  padding: 15px 18px !important;
+  font-family: "Segoe UI", sans-serif;
+  font-size: 14px;
+  min-height: 60px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  animation: toastSlide 0.4s ease-in-out;
+}
+
+/* Toast Types */
+
+.Toastify__toast--success {
+  background: linear-gradient(135deg, #22c55e, #16a34a) !important;
+  color: white !important;
+}
+
+.Toastify__toast--error {
+  background: linear-gradient(135deg, #ef4444, #dc2626) !important;
+  color: white !important;
+}
+
+.Toastify__toast--warning {
+  background: linear-gradient(135deg, #f59e0b, #d97706) !important;
+  color: white !important;
+}
+
+.Toastify__toast--info {
+  background: linear-gradient(135deg, #3b82f6, #2563eb) !important;
+  color: white !important;
+}
+
+/* Progress Bar */
+
+.Toastify__progress-bar {
+  height: 4px !important;
+  background: rgba(255, 255, 255, 0.7) !important;
+}
+
+/* Close Button */
+
+.Toastify__close-button {
+  color: white !important;
+  opacity: 0.8;
+}
+
+.Toastify__close-button:hover {
+  opacity: 1;
+}
+
+/* Animation */
+
+@keyframes toastSlide {
+  from {
+    transform: translateX(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+  .Toastify__toast-container {
+    left: 10px !important;
+    right: 10px !important;
+    width: auto !important;
+  }
+
+  .useraddposts-container {
+    margin: 30px 12px;
+    padding: 20px;
+  }
+}
